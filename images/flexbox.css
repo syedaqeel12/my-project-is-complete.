@@ -1,0 +1,31 @@
+.footer{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-1 a{
+       list-style: none;
+       color: purple;
+       font-size: 20px;
+         font-weight: bold; 
+}
+.fa-facebook{
+    color: blue;
+    padding: 5px;
+    font-size: 30px;
+}
+.fa-twitter{
+    color: skyblue;
+    padding: 5px;
+    font-size: 30px;
+}
+.fa-instagram{
+    color: red;
+    padding: 5px;
+    font-size: 30px;
+}
+.fa-linkedin{
+    color: navy;
+    padding: 5px;
+    font-size: 30px;
+}

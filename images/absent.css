@@ -1,0 +1,81 @@
+.banner-image{
+   width: 100vw;
+   height: 70vh;
+   }
+.product-heading{
+text-align: center;
+margin: 20px 0;
+font-size: 80px;
+}
+.Products img{
+   width: 400px;
+   height: 400px;
+   border-radius: 25px;
+   margin: 15px 10px;
+ 
+}
+.Products h3{
+   font-size: 40px;
+   margin: 0px 30px;
+}
+.Products p{
+   font-size: 30px;
+   font-weight: bold;
+    margin: 15px 30px;
+}
+.Products button{
+   border: none;
+    margin: 15px 30px;
+    width: 120px;
+    margin-top: 10px;
+    background-color: blue;
+    color: rgb(63, 27, 27);
+    border-radius: 20px;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 16px;
+}
+.Products{
+   display: flex;
+    flex-wrap:wrap ;
+}
+.product-1{
+   margin: 0px;
+}
+
+.footer{
+   
+   
+      background-color: lightgray;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-1 a{
+       list-style: none;
+       color: purple;
+       font-size: 20px;
+         font-weight: bold; 
+}
+.fa-facebook{
+    color: blue;
+    padding: 5px;
+    font-size: 30px;
+}
+.fa-twitter{
+    color: skyblue;
+    padding: 5px;
+    font-size: 30px;
+}
+.fa-instagram{
+    color: red;
+    padding: 5px;
+    font-size: 30px;
+}
+.fa-linkedin{
+    color: navy;
+    padding: 5px;
+    font-size: 30px;
+    border-radius: 5px;
+}
+
+ 

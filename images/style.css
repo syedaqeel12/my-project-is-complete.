@@ -1,0 +1,21 @@
+/* .box-1{
+    border: 20px solid blue;
+    padding: 20px;
+    margin: 40px;
+}
+.box-2{
+    border: 10px solid purple;
+    margin: 20px solid red;
+} */
+
+.pic-1{
+    width: 30vw;
+    height: 40vh;
+    padding: 20px;
+}
+
+.pic-2{
+    width: 30vw;
+    height: 40vh;
+    padding: 20px;
+}
